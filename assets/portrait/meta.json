@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-12T13:59:47+00:00",
+  "updated_at": "2026-12-13T12:09:31+00:00",
   "count": 100,
   "data": [
-    {
-      "id": "21276x",
-      "source": "https://www.pixiv.net/en/artworks/144741717",
-      "added_at": "2026-11-15T05:24:00+00:00"
-    },
-    {
-      "id": "og7z85",
-      "source": "https://www.pixiv.net/en/artworks/151091462",
-      "added_at": "2026-11-15T05:24:02+00:00"
-    },
     {
       "id": "pompl9",
       "source": "https://www.pixiv.net/users/74657789",
@@ -501,6 +491,16 @@
       "id": "w53376",
       "source": "https://www.pixiv.net/en/users/2004676",
       "added_at": "2026-12-12T13:59:45+00:00"
+    },
+    {
+      "id": "9o978k",
+      "source": "https://www.bilibili.com/opus/1206370143579406357",
+      "added_at": "2026-12-13T12:09:25+00:00"
+    },
+    {
+      "id": "d8dxdo",
+      "source": "https://x.com/elfe_art",
+      "added_at": "2026-12-13T12:09:30+00:00"
     }
   ]
 }
